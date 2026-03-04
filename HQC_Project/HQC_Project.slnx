@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="HQC_Project/HQC_Project.vcxproj" Id="80550295-2f73-4d89-b8e1-9cbb6b67d3cc" />
+</Solution>

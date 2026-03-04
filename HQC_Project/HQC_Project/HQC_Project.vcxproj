@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>18.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{80550295-2f73-4d89-b8e1-9cbb6b67d3cc}</ProjectGuid>
+    <RootNamespace>HQCProject</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <IncludePath>C:\Program Files\OpenSSL-Win64\include;$(IncludePath)</IncludePath>
+    <LibraryPath>C:\Program Files\OpenSSL-Win64\lib\VC\x64\MTd;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <IncludePath>C:\Program Files\OpenSSL-Win64\include;$(IncludePath)</IncludePath>
+    <LibraryPath>C:\Program Files\OpenSSL-Win64\lib\VC\x64\MTd;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions);_CRT_SECURE_NO_WARNINGS;OPENSSL_SUPPRESS_DEPRECATED</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>C:\Users\扶光\Desktop\HQC-Round3\HQC_Project\my_codes;C:\Users\扶光\Desktop\HQC-Round3\HQC\hqc-submission_2020-10-14\Reference_Implementation\hqc-128\lib\rng;C:\Users\扶光\Desktop\HQC-Round3\HQC\hqc-submission_2020-10-14\Reference_Implementation\hqc-128\lib\hash;C:\Users\扶光\Desktop\HQC-Round3\HQC\hqc-submission_2020-10-14\Reference_Implementation\hqc-128\lib\fips202;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>libssl.lib;libcrypto.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions);_CRT_SECURE_NO_WARNINGS;OPENSSL_SUPPRESS_DEPRECATED</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>C:\Users\扶光\Desktop\HQC-Round3\HQC_Project\my_codes;C:\Users\扶光\Desktop\HQC-Round3\HQC\hqc-submission_2020-10-14\Reference_Implementation\hqc-128\lib\rng;C:\Users\扶光\Desktop\HQC-Round3\HQC\hqc-submission_2020-10-14\Reference_Implementation\hqc-128\lib\hash;C:\Users\扶光\Desktop\HQC-Round3\HQC\hqc-submission_2020-10-14\Reference_Implementation\hqc-128\lib\fips202;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>libssl.lib;libcrypto.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\HQC\hqc-submission_2020-10-14\Reference_Implementation\hqc-128\lib\fips202\fips202.c" />
+    <ClCompile Include="..\..\HQC\hqc-submission_2020-10-14\Reference_Implementation\hqc-128\lib\hash\hash.c" />
+    <ClCompile Include="..\..\HQC\hqc-submission_2020-10-14\Reference_Implementation\hqc-128\lib\rng\rng.c" />
+    <ClCompile Include="..\..\HQC\hqc-submission_2020-10-14\Reference_Implementation\hqc-128\src\code.c" />
+    <ClCompile Include="..\..\HQC\hqc-submission_2020-10-14\Reference_Implementation\hqc-128\src\fft.c" />
+    <ClCompile Include="..\..\HQC\hqc-submission_2020-10-14\Reference_Implementation\hqc-128\src\gf.c" />
+    <ClCompile Include="..\..\HQC\hqc-submission_2020-10-14\Reference_Implementation\hqc-128\src\gf2x.c" />
+    <ClCompile Include="..\..\HQC\hqc-submission_2020-10-14\Reference_Implementation\hqc-128\src\hqc.c" />
+    <ClCompile Include="..\..\HQC\hqc-submission_2020-10-14\Reference_Implementation\hqc-128\src\kem.c" />
+    <ClCompile Include="..\..\HQC\hqc-submission_2020-10-14\Reference_Implementation\hqc-128\src\main_kat.c" />
+    <ClCompile Include="..\..\HQC\hqc-submission_2020-10-14\Reference_Implementation\hqc-128\src\parsing.c" />
+    <ClCompile Include="..\..\HQC\hqc-submission_2020-10-14\Reference_Implementation\hqc-128\src\reed_muller.c" />
+    <ClCompile Include="..\..\HQC\hqc-submission_2020-10-14\Reference_Implementation\hqc-128\src\reed_solomon.c" />
+    <ClCompile Include="..\..\HQC\hqc-submission_2020-10-14\Reference_Implementation\hqc-128\src\vector.c" />
+    <ClCompile Include="..\my_codes\bch_code.c" />
+    <ClCompile Include="..\my_codes\parity_code.c" />
+    <ClCompile Include="..\my_codes\tensor_product.c" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\HQC\hqc-submission_2020-10-14\Reference_Implementation\hqc-128\lib\fips202\fips202.h" />
+    <ClInclude Include="..\..\HQC\hqc-submission_2020-10-14\Reference_Implementation\hqc-128\lib\hash\hash.h" />
+    <ClInclude Include="..\..\HQC\hqc-submission_2020-10-14\Reference_Implementation\hqc-128\lib\rng\rng.h" />
+    <ClInclude Include="..\..\HQC\hqc-submission_2020-10-14\Reference_Implementation\hqc-128\src\api.h" />
+    <ClInclude Include="..\..\HQC\hqc-submission_2020-10-14\Reference_Implementation\hqc-128\src\code.h" />
+    <ClInclude Include="..\..\HQC\hqc-submission_2020-10-14\Reference_Implementation\hqc-128\src\fft.h" />
+    <ClInclude Include="..\..\HQC\hqc-submission_2020-10-14\Reference_Implementation\hqc-128\src\gf.h" />
+    <ClInclude Include="..\..\HQC\hqc-submission_2020-10-14\Reference_Implementation\hqc-128\src\gf2x.h" />
+    <ClInclude Include="..\..\HQC\hqc-submission_2020-10-14\Reference_Implementation\hqc-128\src\hqc.h" />
+    <ClInclude Include="..\..\HQC\hqc-submission_2020-10-14\Reference_Implementation\hqc-128\src\parameters.h" />
+    <ClInclude Include="..\..\HQC\hqc-submission_2020-10-14\Reference_Implementation\hqc-128\src\parsing.h" />
+    <ClInclude Include="..\..\HQC\hqc-submission_2020-10-14\Reference_Implementation\hqc-128\src\reed_muller.h" />
+    <ClInclude Include="..\..\HQC\hqc-submission_2020-10-14\Reference_Implementation\hqc-128\src\reed_solomon.h" />
+    <ClInclude Include="..\..\HQC\hqc-submission_2020-10-14\Reference_Implementation\hqc-128\src\vector.h" />
+    <ClInclude Include="..\my_codes\bch_code.h" />
+    <ClInclude Include="..\my_codes\parity_code.h" />
+    <ClInclude Include="..\my_codes\tensor_product.h" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

@@ -1,0 +1,3 @@
+﻿  tensor_product.c
+C:\Users\扶光\Desktop\HQC-Round3\HQC_Project\my_codes\tensor_product.c(14,5): warning C4013: “bch_encode”未定义；假设外部返回 int
+  HQC_Project.vcxproj -> C:\Users\扶光\Desktop\HQC-Round3\HQC_Project\x64\Debug\HQC_Project.exe

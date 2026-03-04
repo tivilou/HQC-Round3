@@ -1,0 +1,206 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u6276\u5149\\Desktop\\HQC-Round3\\HQC_Project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{80550295-2F73-4D89-B8E1-9CBB6B67D3CC}|HQC_Project\\HQC_Project.vcxproj|C:\\Users\\\u6276\u5149\\Desktop\\HQC-Round3\\HQC_Project\\my_codes\\tensor_product.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{80550295-2F73-4D89-B8E1-9CBB6B67D3CC}|HQC_Project\\HQC_Project.vcxproj|solutionrelative:my_codes\\tensor_product.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80550295-2F73-4D89-B8E1-9CBB6B67D3CC}|HQC_Project\\HQC_Project.vcxproj|C:\\Users\\\u6276\u5149\\Desktop\\HQC-Round3\\HQC_Project\\my_codes\\tensor_product.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{80550295-2F73-4D89-B8E1-9CBB6B67D3CC}|HQC_Project\\HQC_Project.vcxproj|solutionrelative:my_codes\\tensor_product.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80550295-2F73-4D89-B8E1-9CBB6B67D3CC}|HQC_Project\\HQC_Project.vcxproj|C:\\Users\\\u6276\u5149\\Desktop\\HQC-Round3\\HQC\\hqc-submission_2020-10-14\\Reference_Implementation\\hqc-128\\src\\parameters.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80550295-2F73-4D89-B8E1-9CBB6B67D3CC}|HQC_Project\\HQC_Project.vcxproj|C:\\Users\\\u6276\u5149\\Desktop\\HQC-Round3\\HQC\\hqc-submission_2020-10-14\\Reference_Implementation\\hqc-128\\src\\gf2x.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80550295-2F73-4D89-B8E1-9CBB6B67D3CC}|HQC_Project\\HQC_Project.vcxproj|C:\\Users\\\u6276\u5149\\Desktop\\HQC-Round3\\HQC\\hqc-submission_2020-10-14\\Reference_Implementation\\hqc-128\\src\\main_kat.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80550295-2F73-4D89-B8E1-9CBB6B67D3CC}|HQC_Project\\HQC_Project.vcxproj|C:\\Users\\\u6276\u5149\\Desktop\\HQC-Round3\\HQC\\hqc-submission_2020-10-14\\Reference_Implementation\\hqc-128\\src\\code.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80550295-2F73-4D89-B8E1-9CBB6B67D3CC}|HQC_Project\\HQC_Project.vcxproj|C:\\Users\\\u6276\u5149\\Desktop\\HQC-Round3\\HQC_Project\\my_codes\\parity_code.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{80550295-2F73-4D89-B8E1-9CBB6B67D3CC}|HQC_Project\\HQC_Project.vcxproj|solutionrelative:my_codes\\parity_code.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80550295-2F73-4D89-B8E1-9CBB6B67D3CC}|HQC_Project\\HQC_Project.vcxproj|C:\\Users\\\u6276\u5149\\Desktop\\HQC-Round3\\HQC_Project\\my_codes\\parity_code.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{80550295-2F73-4D89-B8E1-9CBB6B67D3CC}|HQC_Project\\HQC_Project.vcxproj|solutionrelative:my_codes\\parity_code.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80550295-2F73-4D89-B8E1-9CBB6B67D3CC}|HQC_Project\\HQC_Project.vcxproj|C:\\Users\\\u6276\u5149\\Desktop\\HQC-Round3\\HQC_Project\\my_codes\\bch_code.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{80550295-2F73-4D89-B8E1-9CBB6B67D3CC}|HQC_Project\\HQC_Project.vcxproj|solutionrelative:my_codes\\bch_code.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80550295-2F73-4D89-B8E1-9CBB6B67D3CC}|HQC_Project\\HQC_Project.vcxproj|C:\\Users\\\u6276\u5149\\Desktop\\HQC-Round3\\HQC_Project\\my_codes\\bch_code.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{80550295-2F73-4D89-B8E1-9CBB6B67D3CC}|HQC_Project\\HQC_Project.vcxproj|solutionrelative:my_codes\\bch_code.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 34,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 270,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "parameters.h",
+              "DocumentMoniker": "C:\\Users\\\u6276\u5149\\Desktop\\HQC-Round3\\HQC\\hqc-submission_2020-10-14\\Reference_Implementation\\hqc-128\\src\\parameters.h",
+              "RelativeDocumentMoniker": "..\\HQC\\hqc-submission_2020-10-14\\Reference_Implementation\\hqc-128\\src\\parameters.h",
+              "ToolTip": "C:\\Users\\\u6276\u5149\\Desktop\\HQC-Round3\\HQC\\hqc-submission_2020-10-14\\Reference_Implementation\\hqc-128\\src\\parameters.h",
+              "RelativeToolTip": "..\\HQC\\hqc-submission_2020-10-14\\Reference_Implementation\\hqc-128\\src\\parameters.h",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAADsAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-04T02:03:17.246Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "bch_code.c",
+              "DocumentMoniker": "C:\\Users\\\u6276\u5149\\Desktop\\HQC-Round3\\HQC_Project\\my_codes\\bch_code.c",
+              "RelativeDocumentMoniker": "my_codes\\bch_code.c",
+              "ToolTip": "C:\\Users\\\u6276\u5149\\Desktop\\HQC-Round3\\HQC_Project\\my_codes\\bch_code.c",
+              "RelativeToolTip": "my_codes\\bch_code.c",
+              "ViewState": "AgIAAPwAAAAAAAAAAAAAAAEBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-03-03T07:40:22.412Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "code.c",
+              "DocumentMoniker": "C:\\Users\\\u6276\u5149\\Desktop\\HQC-Round3\\HQC\\hqc-submission_2020-10-14\\Reference_Implementation\\hqc-128\\src\\code.c",
+              "RelativeDocumentMoniker": "..\\HQC\\hqc-submission_2020-10-14\\Reference_Implementation\\hqc-128\\src\\code.c",
+              "ToolTip": "C:\\Users\\\u6276\u5149\\Desktop\\HQC-Round3\\HQC\\hqc-submission_2020-10-14\\Reference_Implementation\\hqc-128\\src\\code.c",
+              "RelativeToolTip": "..\\HQC\\hqc-submission_2020-10-14\\Reference_Implementation\\hqc-128\\src\\code.c",
+              "ViewState": "AgIAACoAAAAAAAAAAAAcwEYAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-03-03T07:59:05.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "parity_code.c",
+              "DocumentMoniker": "C:\\Users\\\u6276\u5149\\Desktop\\HQC-Round3\\HQC_Project\\my_codes\\parity_code.c",
+              "RelativeDocumentMoniker": "my_codes\\parity_code.c",
+              "ToolTip": "C:\\Users\\\u6276\u5149\\Desktop\\HQC-Round3\\HQC_Project\\my_codes\\parity_code.c",
+              "RelativeToolTip": "my_codes\\parity_code.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-03-03T07:53:51.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "parity_code.h",
+              "DocumentMoniker": "C:\\Users\\\u6276\u5149\\Desktop\\HQC-Round3\\HQC_Project\\my_codes\\parity_code.h",
+              "RelativeDocumentMoniker": "my_codes\\parity_code.h",
+              "ToolTip": "C:\\Users\\\u6276\u5149\\Desktop\\HQC-Round3\\HQC_Project\\my_codes\\parity_code.h",
+              "RelativeToolTip": "my_codes\\parity_code.h",
+              "ViewState": "AgIAABYAAAAAAAAAAAAowCcAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-03T07:52:38.743Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "bch_code.h",
+              "DocumentMoniker": "C:\\Users\\\u6276\u5149\\Desktop\\HQC-Round3\\HQC_Project\\my_codes\\bch_code.h",
+              "RelativeDocumentMoniker": "my_codes\\bch_code.h",
+              "ToolTip": "C:\\Users\\\u6276\u5149\\Desktop\\HQC-Round3\\HQC_Project\\my_codes\\bch_code.h",
+              "RelativeToolTip": "my_codes\\bch_code.h",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAAAFcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-03T07:31:19.102Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "tensor_product.h",
+              "DocumentMoniker": "C:\\Users\\\u6276\u5149\\Desktop\\HQC-Round3\\HQC_Project\\my_codes\\tensor_product.h",
+              "RelativeDocumentMoniker": "my_codes\\tensor_product.h",
+              "ToolTip": "C:\\Users\\\u6276\u5149\\Desktop\\HQC-Round3\\HQC_Project\\my_codes\\tensor_product.h",
+              "RelativeToolTip": "my_codes\\tensor_product.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-03T08:27:40.528Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "main_kat.c",
+              "DocumentMoniker": "C:\\Users\\\u6276\u5149\\Desktop\\HQC-Round3\\HQC\\hqc-submission_2020-10-14\\Reference_Implementation\\hqc-128\\src\\main_kat.c",
+              "RelativeDocumentMoniker": "..\\HQC\\hqc-submission_2020-10-14\\Reference_Implementation\\hqc-128\\src\\main_kat.c",
+              "ToolTip": "C:\\Users\\\u6276\u5149\\Desktop\\HQC-Round3\\HQC\\hqc-submission_2020-10-14\\Reference_Implementation\\hqc-128\\src\\main_kat.c",
+              "RelativeToolTip": "..\\HQC\\hqc-submission_2020-10-14\\Reference_Implementation\\hqc-128\\src\\main_kat.c",
+              "ViewState": "AgIAANUAAAAAAAAAAAAAAN4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-03-01T14:09:38.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "tensor_product.c",
+              "DocumentMoniker": "C:\\Users\\\u6276\u5149\\Desktop\\HQC-Round3\\HQC_Project\\my_codes\\tensor_product.c",
+              "RelativeDocumentMoniker": "my_codes\\tensor_product.c",
+              "ToolTip": "C:\\Users\\\u6276\u5149\\Desktop\\HQC-Round3\\HQC_Project\\my_codes\\tensor_product.c",
+              "RelativeToolTip": "my_codes\\tensor_product.c",
+              "ViewState": "AgIAABoAAAAAAAAAAAAcwC8AAABeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-03-03T08:28:30.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "gf2x.c",
+              "DocumentMoniker": "C:\\Users\\\u6276\u5149\\Desktop\\HQC-Round3\\HQC\\hqc-submission_2020-10-14\\Reference_Implementation\\hqc-128\\src\\gf2x.c",
+              "RelativeDocumentMoniker": "..\\HQC\\hqc-submission_2020-10-14\\Reference_Implementation\\hqc-128\\src\\gf2x.c",
+              "ToolTip": "C:\\Users\\\u6276\u5149\\Desktop\\HQC-Round3\\HQC\\hqc-submission_2020-10-14\\Reference_Implementation\\hqc-128\\src\\gf2x.c",
+              "RelativeToolTip": "..\\HQC\\hqc-submission_2020-10-14\\Reference_Implementation\\hqc-128\\src\\gf2x.c",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAAAKcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-03-01T13:57:37.28Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
